@@ -1,0 +1,5 @@
+{
+  "name": "CRO 상세페이지 분석기",
+  "description": "3개 업체의 상세페이지 섹션 이미지를 분석하여 구조를 비교하고 성공 공식을 도출하는 이커머스 CRO 도구입니다.",
+  "requestFramePermissions": []
+}
